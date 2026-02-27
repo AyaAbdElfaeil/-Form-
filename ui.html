@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href ="css/bootstrap.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+body{
+background:url(LOGO.jpeg);background-size: cover;
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+font-size: medium;
+}
+form{
+background: rgba(255,255,255,0.9);
+padding : 60px;
+border-radius :15 pX;
+box-shadow: 0 8Px 32px rgba(0, 0,0,0,2) ;
+width: 800px;
+height: 600px;
+}
+
+    </style>
+</head>
+<body style="background:url(LOGO4.jpeg);background-size: cover;
+font-family: Arial, sans-serif;
+font-size: medium;"
+></bodystyle>>
+
+    <div class="  container d-flex justify-content-center align-items-center "  style="min-height: 100vh;">
+
+  <form>
+  <div class="mb-3">
+    <label for="exampleInputEmail1" class="form-label" style="font-size:x-large;font-Weight: 700">Email address</label>
+    <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
+    <div id="emailHelp" class="form-text  form-text-dark" style="color:#656c72 ;">We'll never share your email with anyone else.</div>
+  </div>
+  <div class="mb-3">
+    <label for="exampleInputName" class="form-label"style="font-size:x-large;font-Weight: 700">Full Name </label>
+    <input type="text" class="form-control" id="exampleInputName">
+  </div>
+  <div class="mb-3 form-check">
+    <input type="checkbox" class="form-check-input" id="exampleCheck1" style="color:#656c72 ;">
+    <label class="form-check-label" for="exampleCheck1"> Are You Sure ? </label>
+  </div>
+  <button type="submit" class="btn btn-dark" style="font-Weight: 1000 ;font-size:larger;">Submit</button>
+</form>
+</div>
+<script>
+const myform = document.querySelector('form');
+myform.addEventListener('submit',function(e)
+      {
+
+        e.preventdefault();
+     
+const namevalue = document.getElementById('exampleInputName').value;
+const emailvalue =  document.getElementById('exampleInputEmail1').value;
+       console.log ("Captured Data :");
+       console.log("Name:"+namevalue );
+       console.log("Email:"+emailvalue );
+   alert("Data Captured successfully!Check  console .");
+   myform.reset();
+    } );    
+       
+
+
+</script>
+
+
+
+<script src ="js/popper.min.js"></script> 
+<script src ="js/jquery-migrate-3.6.0.js"></script> 
+<script src ="js/bootstrap.js"></script>
+</body>
+</html>
